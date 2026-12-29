@@ -27,9 +27,10 @@ Everything is encrypted on the way.
 - **Ads** (Google AdMob): Google uses your advertising ID and other device IDs, your IP address and the rough area it points to, how you interact with the app and its ads, and how the app performs. It uses them to choose and measure ads and to prevent fraud. Where the law requires it, you are asked first, and you can change your answer under Settings → Data and privacy → Privacy choices. There are no ads with Scootbatt Pro.
 - **Maps** (OpenStreetMap): when you look at a map, its servers get your IP address and which part of the map to send.
 - **Xiaomi**: only if you set up a newer Xiaomi scooter with your Xiaomi account. You sign in on Xiaomi's own page, and the app uses that sign-in once to get your scooter's key from Xiaomi's servers. The app never sees your password.
+- **Reports about a scooter Scootbatt doesn't know yet** (GitHub): only if you choose to help add yours. The app puts together what your scooter offers and says over Bluetooth, its Bluetooth name without the number at the end, the versions of the app and Android, and what you type in. It takes out the Bluetooth address and anything that looks like a serial number, and shows you all of it. The app sends nothing by itself: you post the report on GitHub with your own account, where everybody can read it. You can edit it there, and ask me to delete it.
 - **Purchases** (Google Play): Google handles the payment. I never see your payment details.
 
-Their own privacy policies: [Google](https://policies.google.com/privacy), [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy), [Xiaomi](https://privacy.mi.com/all/en_US/).
+Their own privacy policies: [Google](https://policies.google.com/privacy), [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy), [Xiaomi](https://privacy.mi.com/all/en_US/), [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Permissions
 

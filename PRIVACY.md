@@ -4,7 +4,7 @@ Last updated: 29 December 2026
 
 Scootbatt is made by [bassepeder](https://github.com/bassepeder). This policy applies to the Scootbatt app for Android (`com.basse.scootbatt`).
 
-Your rides, locations, films and scooter settings stay on your phone. I have no server that receives them, and there is no account. Scootbatt does use Google's services for statistics, crash reports and ads. This page says what they get.
+Your rides, locations, films and scooter settings stay on your phone. The one exception is the ranking: if you join it, a nickname and how far you ride each day are kept on a server, so that others can see them. Scootbatt also uses Google's services for statistics, crash reports and ads. This page says who gets what.
 
 ## What stays on your phone
 
@@ -31,7 +31,20 @@ Everything is encrypted on the way.
 - **Reports about a scooter Scootbatt doesn't know yet** (GitHub): only if you choose to help add yours. The app puts together what your scooter offers and says over Bluetooth, its Bluetooth name without the number at the end, the versions of the app and Android, and what you type in. It takes out the Bluetooth address and anything that looks like a serial number, and shows you all of it. The app sends nothing by itself: you post the report on GitHub with your own account, where everybody can read it. You can edit it there, and ask me to delete it.
 - **Purchases** (Google Play): Google handles the payment. I never see your payment details.
 
-Their own privacy policies: [Google](https://policies.google.com/privacy), [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy), [Xiaomi](https://privacy.mi.com/all/en_US/), [Tuya](https://www.tuya.com/privacy), [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+Their own privacy policies: [Google](https://policies.google.com/privacy), [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy), [Supabase](https://supabase.com/privacy), [Xiaomi](https://privacy.mi.com/all/en_US/), [Tuya](https://www.tuya.com/privacy), [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+## The ranking
+
+Only if you join it. Without that, nothing below is sent.
+
+- **What others see**: the nickname you choose, your country, a colour, your scooter's model, whether you use Android or an iPhone, and how far you rode in the week, month or year. Every rider in the ranking can see it, and so can the members of the groups you join.
+- **What is stored**: the same, with your distance for each day, the groups you are in, which nicknames you have reported, and when each of these was added or last changed. Also a random number for your account. There is no email, no password and no real name.
+- **What is never sent**: where, when on the day or how fast you ride.
+- **When it is sent**: when you join, after each ride, and when you open the ranking. Only the distance of the last eight days.
+- **Where it is**: on servers in Frankfurt, Germany, which [Supabase](https://supabase.com/privacy) runs for me. Like any server, they see your IP address when the app connects.
+- **Nicknames**: insulting ones are refused or hidden. You can report one by tapping it.
+
+To delete all of it, open the ranking and choose **Leave the ranking** in the menu at the top. Your account and everything that belongs to it are deleted right away. Do this before you uninstall the app, since uninstalling alone doesn't delete it. If you have already uninstalled it, write to me with your nickname, country and scooter model. Accounts that never had a ride are deleted after 60 days, and distances after 400 days.
 
 ## Permissions
 
@@ -45,7 +58,7 @@ You can refuse any of them. Only the parts that need it won't work then.
 
 ## Deleting your data
 
-Delete single rides in the ride history, or everything by uninstalling the app.
+Delete single rides in the ride history, or everything on your phone by uninstalling the app. If you are in the ranking, leave it first: that deletes what is on the server.
 
 Usage statistics are deleted by themselves, at the latest 14 months after you last used the app, and crash reports after 90 days. They don't carry your name, so I usually can't tell which ones are yours. You can delete your advertising ID in Android's settings.
 

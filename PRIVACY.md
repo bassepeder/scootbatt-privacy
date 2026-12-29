@@ -2,7 +2,7 @@
 
 Last updated: 29 December 2026
 
-Scootbatt is made by [bassepeder](https://github.com/bassepeder). This policy applies to the Scootbatt app for Android (`com.basse.scootbatt`).
+Scootbatt is made by [bassepeder](https://github.com/bassepeder). This policy applies to the Scootbatt app for Android (`com.basse.scootbatt`). The one for iPhone and iPad is [here](PRIVACY-iOS.md).
 
 Your rides, locations, films and scooter settings stay on your phone. The one exception is the ranking: if you join it, a nickname and how far you ride each day are kept on a server, so that others can see them. Scootbatt also uses Google's services for statistics, crash reports and ads. This page says who gets what.
 

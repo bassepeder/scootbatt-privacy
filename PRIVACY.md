@@ -12,9 +12,9 @@ Your rides, locations, films and scooter settings stay on your phone. I have no 
 - **Your rides**, with their route if you allow location. You can turn off GPS in the ride recording settings.
 - **Where your scooter was last connected**, if you allow location. You can turn this off on the Anti-theft page.
 - **Your films.** They are saved in your phone's gallery.
-- **The key of a newer Xiaomi scooter**, encrypted.
+- **The key of a newer Xiaomi scooter, or of one with electronics by Tuya**, encrypted.
 
-If your phone makes backups to your Google account, Android includes the app's data in them. The keys of Xiaomi scooters and the codes of other vehicles are left out.
+If your phone makes backups to your Google account, Android includes the app's data in them. The keys of scooters and the codes of other vehicles are left out.
 
 Apart from the details named below, none of this leaves your phone unless you share or export it yourself.
 
@@ -27,10 +27,11 @@ Everything is encrypted on the way.
 - **Ads** (Google AdMob): Google uses your advertising ID and other device IDs, your IP address and the rough area it points to, how you interact with the app and its ads, and how the app performs. It uses them to choose and measure ads and to prevent fraud. Where the law requires it, you are asked first, and you can change your answer under Settings → Data and privacy → Privacy choices. There are no ads with Scootbatt Pro.
 - **Maps** (OpenStreetMap): when you look at a map, its servers get your IP address and which part of the map to send.
 - **Xiaomi**: only if you set up a newer Xiaomi scooter with your Xiaomi account. You sign in on Xiaomi's own page, and the app uses that sign-in once to get your scooter's key from Xiaomi's servers. The app never sees your password.
+- **Tuya**: only if you set up a scooter with electronics by Tuya. You make a free developer project on Tuya's own site and type its access into the app, which uses it once to get your scooter's key and the list of what it can tell from Tuya's servers. The app doesn't keep the access.
 - **Reports about a scooter Scootbatt doesn't know yet** (GitHub): only if you choose to help add yours. The app puts together what your scooter offers and says over Bluetooth, its Bluetooth name without the number at the end, the versions of the app and Android, and what you type in. It takes out the Bluetooth address and anything that looks like a serial number, and shows you all of it. The app sends nothing by itself: you post the report on GitHub with your own account, where everybody can read it. You can edit it there, and ask me to delete it.
 - **Purchases** (Google Play): Google handles the payment. I never see your payment details.
 
-Their own privacy policies: [Google](https://policies.google.com/privacy), [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy), [Xiaomi](https://privacy.mi.com/all/en_US/), [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+Their own privacy policies: [Google](https://policies.google.com/privacy), [OpenStreetMap](https://osmfoundation.org/wiki/Privacy_Policy), [Xiaomi](https://privacy.mi.com/all/en_US/), [Tuya](https://www.tuya.com/privacy), [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## Permissions
 

@@ -4,19 +4,26 @@ Last updated: 30 December 2026
 
 Scootbatt is made by [bassepeder](https://github.com/bassepeder). This policy applies to the Scootbatt app for iPhone and iPad (`com.basse.scootbatt`). The one for Android is [here](PRIVACY.md).
 
-Your rides, locations, films and scooter settings stay on your device. Only if you join the ranking does the distance you ride each day leave it. Scootbatt also uses Google's services for statistics and crash reports. This page says who gets what. There are no ads, and nobody follows you across other apps and websites.
+Your rides, locations, films and scooter settings stay on your device, and in your own iCloud if you switch that on. Only if you join the ranking does the distance you ride each day go anywhere else. Scootbatt also uses Google's services for statistics and crash reports. This page says who gets what. There are no ads, and nobody follows you across other apps and websites.
 
 ## What stays on your device
 
 - **Your scooter's data**: speed, battery, temperatures, serial numbers, settings and charging history.
 - **Your rides**, with their route if you allow location. You can turn off GPS in the ride recording settings.
 - **Where your scooter was last connected**, if you allow location. You can turn this off on the Anti-theft page.
+- **Your home and the last places you searched for** in the range planner, so that you don't have to type them again. They are in no backup, and you can remove them there.
 - **Your films and pictures.** They are saved in your photos. The app can add to them, but not look at them.
 - **The key of a newer Xiaomi scooter, or of one with electronics by Tuya**, in the keychain of this device.
 
 If your device makes backups to iCloud or your computer, they include the app's data. The keys of scooters and the codes of other vehicles only open on this device.
 
 Apart from the details named below, none of this leaves your device unless you share or export it yourself.
+
+## iCloud sync
+
+With Scootbatt Pro you can have the same rides on all your devices. This is off until you switch it on. Your rides with their routes, battery history, charges, maintenance jobs, looks and a few settings are then kept in the private part of your own iCloud, encrypted. I can't see any of it, and neither can other riders. Where you parked, your favourites and the keys of scooters are never part of it.
+
+"Delete from iCloud" on the page about it removes everything there at once. What is on your devices stays. Apple's [privacy policy](https://www.apple.com/legal/privacy/) applies to iCloud itself.
 
 ## What is sent to others
 
@@ -57,7 +64,7 @@ You can refuse any of them. Only the parts that need it won't work then.
 
 ## Deleting your data
 
-Delete single rides in the ride history, or everything by deleting the app. The keys of scooters stay in the keychain until you remove them in the app or erase the device.
+Delete single rides in the ride history, or everything by deleting the app. If you use iCloud sync, delete what is there on its page before that. The keys of scooters stay in the keychain until you remove them in the app or erase the device.
 
 Usage statistics are deleted by themselves, at the latest 14 months after you last used the app, and crash reports after 90 days. They don't carry your name, so I usually can't tell which ones are yours.
 

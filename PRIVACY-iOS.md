@@ -27,7 +27,7 @@ With Scootbatt Pro you can have the same rides on all your devices. This is off 
 
 ## What is sent to others
 
-Everything is encrypted on the way. Version 1.0 doesn't send statistics or crash reports yet. Later versions do, as described here.
+Everything is encrypted on the way.
 
 - **Usage statistics** (Google Analytics for Firebase): which parts of the app are used, with details such as your scooter's model, how far and how long a saved ride was, and whether you bought Scootbatt Pro. Also your device's model and language, a random number for this installation, and your rough area, which Google estimates from your IP address. Never your GPS location, your routes, your name or your scooter's serial number. The app doesn't use the advertising ID. You can turn this off under Settings → Privacy.
 - **Crash reports** (Firebase Crashlytics): when something fails, a report with your device's model, the versions of iOS and the app, a random number for this installation, your scooter's model and firmware, and the last message from the scooter. That message can contain a serial number. I use the reports to fix the fault.

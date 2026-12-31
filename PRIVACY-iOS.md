@@ -1,6 +1,6 @@
 # Privacy policy for Scootbatt on iPhone and iPad
 
-Last updated: 30 December 2026
+Last updated: 31 December 2026
 
 Scootbatt is made by [bassepeder](https://github.com/bassepeder). This policy applies to the Scootbatt app for iPhone and iPad (`com.basse.scootbatt`). The one for Android is [here](PRIVACY.md).
 
@@ -35,6 +35,7 @@ Everything is encrypted on the way.
 - **Xiaomi**: only if you set up a newer Xiaomi scooter with your Xiaomi account. You sign in on Xiaomi's own page, and the app uses that sign-in once to get your scooter's key from Xiaomi's servers. The app never sees your password.
 - **Tuya**: only if you set up a scooter with electronics by Tuya. You make a free developer project on Tuya's own site and type its access into the app, which uses it once to get your scooter's key and the list of what it can tell from Tuya's servers. The app doesn't keep the access.
 - **Reports about a scooter Scootbatt doesn't know yet** (GitHub): only if you choose to help add yours. The app puts together what your scooter offers and says over Bluetooth, its Bluetooth name without the number at the end, the versions of the app and iOS, and what you type in. It takes out anything that looks like an address or a serial number, and shows you all of it. The app sends nothing by itself: you post the report on GitHub with your own account, where everybody can read it. You can edit it there, and ask me to delete it.
+- **Bugs and ideas** (GitHub): only if you choose to report a bug or suggest something. The app puts together what you type in, the version of the app and, unless you leave them out, your device's model, its version of iOS and language, and your scooter's model. For a bug also where in the app it was and how often. It takes out Bluetooth addresses, email addresses and anything that looks like a serial number, and shows you all of it. What you type stays on your device until you tap the button for GitHub. That opens GitHub's page with the report filled in, and you post it there with your own account, where everybody can read it. You can edit it there, and ask me to delete it.
 - **The ranking** (Supabase, which keeps the data in the EU for me): only if you join it. See below.
 - **Purchases** (Apple): Apple handles the payment. I never see your payment details.
 
